@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dco-io.vercel.app/sitemap.xml
